@@ -1,5 +1,5 @@
 <p align="center">
- <img src="Banner.jpg" alt="Puzzle Travel - IT | Management Information Systems - Mustafa Gültekin" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=2F81F7&center=true&vCenter=true&width=600&lines=Microsoft+365+%26+Entra+ID+administration;Windows+diagnostics+%26+networking;IT+reporting+%26+inventory+tools" alt="Typing animation" />
 </p>
 
 <h1 align="center">Hey there 👋, I'm Mustafa</h1>
