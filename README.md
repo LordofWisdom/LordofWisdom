@@ -3,14 +3,34 @@
 </p>
 
 <h1 align="center">Hey there 👋, I'm Mustafa</h1>
-<h3 align="center">IT Support Specialist | Systems &amp; Microsoft 365 Administration</h3>
+<h3 align="center">IT Support Specialist | Systems & Microsoft 365 Administration</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=2F81F7&center=true&vCenter=true&width=600&lines=IT+Support+Specialist;Microsoft+365+%26+Entra+ID;IT+reporting+%26+inventory+tools" alt="Typing animation" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mustafa1gultekin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/LordofWisdom/SysLedger/releases"><img src="https://img.shields.io/github/v/release/LordofWisdom/SysLedger?label=SysLedger&style=flat-square" alt="SysLedger release" /></a>
+  <a href="https://github.com/LordofWisdom/SysLedger/blob/main/LICENSE"><img src="https://img.shields.io/github/license/LordofWisdom/SysLedger?style=flat-square" alt="License" /></a>
+</p>
 
 ---
 
-### 🚀 About Me &amp; Focus
+### 🚀 About Me & Focus
 
-* 🌱 Currently working on **Microsoft 365, Entra ID, PowerShell &amp; Batch Automation**
-* 💬 Ask me about **Microsoft Entra ID, M365 Administration, Windows Diagnostics &amp; Networking**
+* 🌱 Currently working on **Microsoft 365, Entra ID, PowerShell & Batch Automation**
+* 💬 Ask me about **Microsoft Entra ID, M365 Administration, Windows Diagnostics & Networking**
+* 🔧 Designing **IT reporting & inventory tools**, see Projects below
+
+---
+
+### 📦 Projects
+
+| Project | What it does | Status | My role |
+|---|---|---|---|
+| [**SysLedger**](https://github.com/LordofWisdom/SysLedger) | Windows 10/11 IT inventory, peripheral discovery and 30-day health diagnostics. Offline, read-only. A4 PDF, HTML, JSON and CSV reports. | Public preview | Product design, specification, review & testing |
+| [**Microsoft 365 PowerShell Scripts (TR)**](https://github.com/LordofWisdom/Microsoft-365-PowerShell-Scripts) | 75 HTML + Excel report scripts for Entra ID, Exchange Online, Teams, Intune, Defender and Purview. | Preview, tested with mock data | Turkish localization & adaptation (upstream: [Ryan-Adams57](https://github.com/Ryan-Adams57/Microsoft-365-PowerShell-Scripts)) |
 
 ---
 
@@ -20,6 +40,7 @@
   <a href="https://www.linkedin.com/in/mustafa1gultekin/" target="_blank" rel="noreferrer">
     <img align="center" src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" alt="LinkedIn" height="32" width="42" />
   </a>
+  <a href="https://www.linkedin.com/in/mustafa1gultekin/" target="_blank" rel="noreferrer">linkedin.com/in/mustafa1gultekin</a>
 </p>
 
 ---
@@ -52,8 +73,9 @@
 
 ---
 
-### 📊 GitHub Streak
+<details>
+<summary>🇹🇷 Türkçe</summary>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LordofWisdom&theme=dark&hide_border=true" alt="LordofWisdom streak" />
-</p>
+BT operasyonunda çalışıyorum ve BT ekipleri için pratik araçlar tasarlıyorum. Şu anki odağım BT raporlama ve envanter araçları; projelerim yukarıda yer alıyor.
+
+</details>
